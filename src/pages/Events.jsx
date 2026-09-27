@@ -95,13 +95,7 @@ const Events = () => {
             </div>
           )}
 
-          {/* Guidelines Box */}
-          <div style={styles.infoBox}>
-            <Landmark size={24} color="var(--accent-color)" />
-            <div style={{ fontSize: '0.9rem', color: 'var(--text-light)', lineHeight: '1.6' }}>
-              <strong>Public Attendance Guidelines:</strong> Unless specified otherwise (e.g., ticketed entry for specific charity performances), all programs held at the Memorial Open Air Theatre or the Indoor Recital Arena are **free to attend** for the public. Seating is on a first-come, first-served basis.
-            </div>
-          </div>
+
 
         </div>
       </section>
@@ -247,6 +241,7 @@ const styles = {
     color: 'var(--text-light)',
     fontSize: '0.95rem',
     lineHeight: '1.65',
+    fontWeight: 'bold',
   },
   infoBox: {
     backgroundColor: 'var(--bg-alt)',

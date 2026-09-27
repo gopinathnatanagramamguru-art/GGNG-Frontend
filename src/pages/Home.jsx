@@ -33,7 +33,7 @@ const LEADERS = [
     name: "Smt Sabna Sreedevi Sasidharan",
     role: "Secretary",
     department: "Guru Gopinath Natanagramam,Cultural Affairs, Government of Kerala",
-    image: "/sabna_s.png"
+    image: "/sabna_s.jpg"
   }
 ];
 
