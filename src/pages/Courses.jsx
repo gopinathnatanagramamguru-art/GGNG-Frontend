@@ -180,17 +180,17 @@ const Courses = () => {
             </div>
             <div className="fee-grid" style={styles.feeGrid}>
               <div style={styles.feeCol}>
-                <h5 style={styles.feeColTitle}>Students (Children)</h5>
+                <h5 style={styles.feeColTitle}>Below 16 years old</h5>
                 <ul style={styles.feeList}>
-                  <li><strong>1 Subject:</strong> Rs. 500/month <span style={styles.feeBreakdown}>(+ Rs. 200 Admission Fee = <strong>Rs. 700/-</strong> Total)</span></li>
-                  <li><strong>2 Subjects:</strong> Rs. 600/month <span style={styles.feeBreakdown}>(+ Rs. 200 Admission Fee = <strong>Rs. 800/-</strong> Total)</span></li>
+                  <li><strong>1 Subject:</strong> Rs. 600/month <span style={styles.feeBreakdown}>(+ Rs. 300 Admission Fee = <strong>Rs. 900/-</strong> Total)</span></li>
+                  <li><strong>2 Subjects:</strong> Rs. 720/month <span style={styles.feeBreakdown}>(+ Rs. 300 Admission Fee = <strong>Rs. 1,020/-</strong> Total)</span></li>
                 </ul>
               </div>
               <div style={styles.feeCol}>
-                <h5 style={styles.feeColTitle}>Adults</h5>
+                <h5 style={styles.feeColTitle}>Above 16 years old</h5>
                 <ul style={styles.feeList}>
-                  <li><strong>1 Subject:</strong> Rs. 600/month <span style={styles.feeBreakdown}>(+ Rs. 200 Admission Fee = <strong>Rs. 800/-</strong> Total)</span></li>
-                  <li><strong>2 Subjects:</strong> Rs. 800/month <span style={styles.feeBreakdown}>(+ Rs. 200 Admission Fee = <strong>Rs. 1,000/-</strong> Total)</span></li>
+                  <li><strong>1 Subject:</strong> Rs. 720/month <span style={styles.feeBreakdown}>(+ Rs. 300 Admission Fee = <strong>Rs. 1,020/-</strong> Total)</span></li>
+                  <li><strong>2 Subjects:</strong> Rs. 960/month <span style={styles.feeBreakdown}>(+ Rs. 300 Admission Fee = <strong>Rs. 1,260/-</strong> Total)</span></li>
                 </ul>
               </div>
             </div>
