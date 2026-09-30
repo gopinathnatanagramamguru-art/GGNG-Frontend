@@ -25,7 +25,7 @@ const About = () => {
       {/* Header Section */}
       <section className="header-section" style={styles.headerSection}>
         <div className="container" style={styles.headerContainer}>
-          <span style={styles.headerGov}>Department of Culture, Govt. of Kerala</span>
+          <span style={styles.headerGov}>Department of Culture, Government of Keralam</span>
           <h1 className="header-title" style={styles.headerTitle}>About the Institution & Legacy</h1>
           <p style={styles.headerSubtitle}>
             Preserving classical heritage, fostering creative arts training, and promoting Kerala Natanam dance form.
@@ -148,7 +148,7 @@ const About = () => {
             <span style={styles.sectionLabel}>Our Roots</span>
             <h2 className="subtitle-text" style={styles.subTitle}>Our Legacy</h2>
             <p style={styles.paragraphCenter}>
-              Established in <b>1994–1995</b> by the Department of Culture, Government of Kerala, Guru Gopinath Natanagramam was envisioned as a comprehensive cultural village. Located in the serene outskirts of Vattiyoorkavu in Thiruvananthapuram, the campus provides a peaceful environment conducive to intensive training, creative research, and cultural tourism.
+              Established in <b>1994–1995</b> by the Department of Culture, Government of Keralam, Guru Gopinath Natanagramam was envisioned as a comprehensive cultural village. Located in the serene outskirts of Vattiyoorkavu in Thiruvananthapuram, the campus provides a peaceful environment conducive to intensive training, creative research, and cultural tourism.
             </p>
             <p style={styles.paragraphCenter}>
               In addition to providing multi-year certificate courses in Kerala Natanam, classical music, and instruments, the Natanagramam manages the **Dance Museum**—the first of its kind in India. The museum showcases traditional dance heritage, costume structures, and visual displays of Guru Gopinath's achievements.

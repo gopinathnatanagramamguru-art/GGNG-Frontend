@@ -7,7 +7,7 @@ const LEADERS = [
   {
     name: "Shri V D Satheesan",
     role: "Hon. Chief Minister",
-    department: "Government of Kerala",
+    department: "Government of Keralam",
     image: "/vd_satheesan.png"
   },
   {
@@ -19,20 +19,20 @@ const LEADERS = [
   {
     name: "Smt Anjana M IAS",
     role: "Special Secretary",
-    department: "Cultural Affairs, Government of Kerala",
+    department: "Cultural Affairs, Government of Keralam",
     image: "/anjana_m.png"
   },
   {
     name: "K Inbasekar IAS",
     role: "Director",
-    department: "Directorate of Culture, Government of Kerala",
+    department: "Directorate of Culture, Government of Keralam",
     image: "/k_inbasekar.png",
     objectPosition: "center 12%"
   },
   {
     name: "Smt Sabna Sreedevi Sasidharan",
     role: "Secretary",
-    department: "Guru Gopinath Natanagramam,Cultural Affairs, Government of Kerala",
+    department: "Guru Gopinath Natanagramam,Cultural Affairs, Government of Keralam",
     image: "/sabna_s.jpg"
   }
 ];
@@ -86,7 +86,7 @@ const Home = () => {
         <div className="ticker-content">
           <span className="ticker-item">🏛️ Welcome to Guru Gopinath Natanagramam - India's premier dance learning and research center.</span>
           <span className="ticker-item">📣 Admissions are now open for Kerala Natanam and Classical Music courses (2026 batches).</span>
-          <span className="ticker-item">🌟 Special Lecture Demonstration & Seminars on Kerala Natanam scheduled every month. Entry Free!</span>
+          <span className="ticker-item">🌟 Special Lecture Demonstration & Seminars on Kerala Natanam scheduled every month.</span>
         </div>
       </div>
 
@@ -104,7 +104,7 @@ const Home = () => {
         </video>
         <div style={styles.heroOverlay} />
         <div className="container" style={styles.heroContent}>
-          <span style={styles.heroGovLabel}>Department of Culture, Government of Kerala</span>
+          <span style={styles.heroGovLabel}>Department of Culture, Government of Keralam</span>
           <h1 className="hero-title" style={styles.heroTitle}>Welcome to Guru Gopinath Natanagramam & National Dance Museum</h1>
           <p className="hero-subtitle" style={styles.heroSubtitle}>
             Immerse yourself in India's first specialized three-storey Dance Museum and a world-class institution dedicated to training classical arts.
@@ -143,7 +143,7 @@ const Home = () => {
           {/* Content paragraphs */}
           <div style={styles.aboutTextColStacked}>
             <p style={styles.aboutText}>
-              <b>Guru Gopinath Natanagramam</b> is an autonomous institution under the Department of Cultural Affairs, Government of Kerala, dedicated to preserving, promoting, and propagating the rich legacy of Natanakalanidhi Dr. Guru Gopinath, the pioneer of Keralanatanam. Located at Vattiyoorkkav, Thiruvananthapuram, the institution serves as a national centre for performing arts, cultural research, education, documentation, and heritage conservation.
+              <b>Guru Gopinath Natanagramam</b> is an autonomous institution under the Department of Cultural Affairs, Government of Keralam, dedicated to preserving, promoting, and propagating the rich legacy of Natanakalanidhi Dr. Guru Gopinath, the pioneer of Keralanatanam. Located at Vattiyoorkkav, Thiruvananthapuram, the institution serves as a national centre for performing arts, cultural research, education, documentation, and heritage conservation.
             </p>
             <p style={styles.aboutText}>
               The institution offers systematic training in Indian classical dance forms, with special emphasis on Keralanatanam, Indian classical dance forms, and Music, while also conducting workshops, seminars, lecture demonstrations, festivals, and performances by eminent artists from across the country. Guru Gopinath Natanagramam regularly organizes prestigious cultural events such as Guru Gopinath Jayanti, Natyolsavam, national dance festivals, folk festivals, and award ceremonies such as National Natya Puraskaram and Saparya Puraskaram, that recognize outstanding contributions to the field of performing arts.

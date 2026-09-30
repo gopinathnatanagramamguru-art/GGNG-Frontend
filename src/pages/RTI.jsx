@@ -5,7 +5,7 @@ const RTI_SECTIONS = [
   {
     id: 'sec1',
     title: '1. Particulars of Organisation, Functions and Duties',
-    content: 'Guru Gopinath Natanagramam is an autonomous institution under the Department of Cultural Affairs, Government of Kerala. Established to preserve and propagate the legacy of Natanakalanidhi Dr. Guru Gopinath (the pioneer of Keralanatanam), it functions as a prominent cultural centre for performing arts training, research, and documentation.'
+    content: 'Guru Gopinath Natanagramam is an autonomous institution under the Department of Cultural Affairs, Government of Keralam. Established to preserve and propagate the legacy of Natanakalanidhi Dr. Guru Gopinath (the pioneer of Keralanatanam), it functions as a prominent cultural centre for performing arts training, research, and documentation.'
   },
   {
     id: 'sec2',
@@ -15,12 +15,12 @@ const RTI_SECTIONS = [
   {
     id: 'sec3',
     title: '3. Procedure of Decision Making and Accountability',
-    content: 'The administration of Natanagramam is vested in the Executive Committee and Governing Body, chaired by the Hon. Minister for Cultural Affairs, Government of Kerala. Academic policy and program planning are structured through sub-committees. Public funds and grants are audited regularly by Government auditors.'
+    content: 'The administration of Natanagramam is vested in the Executive Committee and Governing Body, chaired by the Hon. Minister for Cultural Affairs, Government of Keralam. Academic policy and program planning are structured through sub-committees. Public funds and grants are audited regularly by Government auditors.'
   },
   {
     id: 'sec4',
     title: '4. Norms set for the discharge of functions',
-    content: 'Functions are performed according to annual academic schedules for Keralanatanam and music courses, standard operation guidelines for the Guru Gopinath National Dance Museum, and directives from the Department of Culture, Government of Kerala.'
+    content: 'Functions are performed according to annual academic schedules for Keralanatanam and music courses, standard operation guidelines for the Guru Gopinath National Dance Museum, and directives from the Department of Culture, Government of Keralam.'
   },
   {
     id: 'sec5',
@@ -50,7 +50,7 @@ const RTI = () => {
       {/* Header Banner */}
       <section className="banner-section rti-banner" style={styles.banner}>
         <div className="container" style={styles.bannerContainer}>
-          <span style={styles.govtLabel}>Department of Culture, Government of Kerala</span>
+          <span style={styles.govtLabel}>Department of Culture, Government of Keralam</span>
           <h1 className="banner-title" style={styles.bannerTitle}>Right to Information (RTI)</h1>
           <p style={styles.bannerSubtitle}>
             Statutory disclosures, contact details of designated officials, and guidance on requesting information under the RTI Act, 2005.

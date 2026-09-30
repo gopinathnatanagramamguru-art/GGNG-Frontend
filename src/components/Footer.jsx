@@ -10,11 +10,11 @@ const Footer = () => {
         <div style={styles.col}>
           <h3 style={styles.colTitle}>Guru Gopinath Natanagramam</h3>
           <p style={styles.text}>
-            Established by the Department of Culture, Government of Kerala, to preserve, train, and promote the legacy of Kerala Natanam and the classical dance museum.
+            Established by the Department of Culture, Government of Keralam, to preserve, train, and promote the legacy of Kerala Natanam and the classical dance museum.
           </p>
           <div style={styles.govAuthority}>
             <ShieldCheck size={16} color="var(--accent-color)" />
-            <span style={styles.govText}>Government of Kerala Undertaking</span>
+            <span style={styles.govText}>Government of Keralam Undertaking</span>
           </div>
         </div>
 
@@ -77,7 +77,7 @@ const Footer = () => {
 
       <div style={styles.bottom}>
         <div className="container footer-bottom-container" style={styles.bottomContainer}>
-          <p>© {new Date().getFullYear()} Guru Gopinath Natanagramam. All Rights Reserved. Managed by Department of Culture, Govt. of Kerala.</p>
+          <p>© {new Date().getFullYear()} Guru Gopinath Natanagramam. All Rights Reserved. Managed by Department of Culture, Govt. of Keralam.</p>
 
         </div>
       </div>

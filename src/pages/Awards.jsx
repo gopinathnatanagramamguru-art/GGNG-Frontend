@@ -25,7 +25,7 @@ const Awards = () => {
       title: 'Guru Kumudini Lakhia',
       subtitle: 'Kathak Exponent & Scholar',
       image: '/kumudini_lakhia.png',
-      description: 'Kathak exponent Guru Kumudini Lakhia has been selected for the Guru Gopinath Desiya Natya Puraskaram, 2021, the highest award conferred by the Government of Kerala for excellence in dance. Born in 1930 in Ahmedabad, Ms. Lakhia has done extensive research in Kathak dance and popularised the dance form. She was conferred the Padma Bhushan award for her contributions.'
+      description: 'Kathak exponent Guru Kumudini Lakhia has been selected for the Guru Gopinath Desiya Natya Puraskaram, 2021, the highest award conferred by the Government of Keralam for excellence in dance. Born in 1930 in Ahmedabad, Ms. Lakhia has done extensive research in Kathak dance and popularised the dance form. She was conferred the Padma Bhushan award for her contributions.'
     },
     {
       id: 4,
@@ -60,7 +60,7 @@ const Awards = () => {
       {/* Header Banner */}
       <section className="banner-section" style={styles.banner}>
         <div className="container" style={styles.bannerContainer}>
-          <span style={styles.govtLabel}>Department of Culture, Government of Kerala</span>
+          <span style={styles.govtLabel}>Department of Culture, Government of Keralam</span>
           <h1 className="banner-title" style={styles.bannerTitle}>Awards & Recognition</h1>
           <p style={styles.bannerSubtitle}>
             Celebrating outstanding artistic excellence, academic documentation, and lifelong dedication to classical performing arts.
@@ -89,7 +89,7 @@ const Awards = () => {
               <div style={styles.aboutBlock}>
                 <h3 style={styles.blockTitle}>About The Award</h3>
                 <p style={styles.blockText}>
-                  The <strong>Guru Gopinath National Natya Puraskaram</strong> (also known as the <strong>Guru Gopinath Desiya Natya Puraskaram</strong>) is the highest dance award conferred by the Government of Kerala.
+                  The <strong>Guru Gopinath National Natya Puraskaram</strong> (also known as the <strong>Guru Gopinath Desiya Natya Puraskaram</strong>) is the highest dance award conferred by the Government of Keralam.
                 </p>
                 <p style={styles.blockText}>
                   Instituted by the Guru Gopinath Natana Gramam for the Department of Cultural Affairs, it honors lifetime achievements in Indian classical dance. The award recognizes artists who have made monumental contributions to the preservation and growth of traditional performance arts.
@@ -110,7 +110,7 @@ const Awards = () => {
                   </li>
                   <li style={styles.listItem}>
                     <span style={styles.bullet}>•</span>
-                    <span><strong>Presentation:</strong> Conferred by the Government of Kerala and presented by the Hon’ble Minister for Culture during cultural celebrations.</span>
+                    <span><strong>Presentation:</strong> Conferred by the Government of Keralam and presented by the Hon’ble Minister for Culture during cultural celebrations.</span>
                   </li>
                 </ul>
               </div>
@@ -213,7 +213,7 @@ const Awards = () => {
               <div style={styles.aboutBlock}>
                 <h3 style={styles.blockTitle}>About The Award</h3>
                 <p style={styles.blockText}>
-                  The <strong>Guru Gopinath Saparya Puraskaram</strong> is a prestigious Kerala State Award instituted by Guru Gopinath Natanagramam on behalf of the Department of Cultural Affairs, Government of Kerala, to honour eminent Keralanatanam artists who have made outstanding lifetime contributions to the preservation, promotion, and propagation of Guru Gopinath’s unique style of Keralanatanam.
+                  The <strong>Guru Gopinath Saparya Puraskaram</strong> is a prestigious Kerala State Award instituted by Guru Gopinath Natanagramam on behalf of the Department of Cultural Affairs, Government of Keralam, to honour eminent Keralanatanam artists who have made outstanding lifetime contributions to the preservation, promotion, and propagation of Guru Gopinath’s unique style of Keralanatanam.
                 </p>
                 <p style={styles.blockText}>
                   The award recognises distinguished artists whose lifelong dedication, artistic excellence, teaching, research, choreography, and cultural service have significantly enriched the heritage of Keralanatanam and inspired future generations of performers and scholars.
@@ -234,7 +234,7 @@ const Awards = () => {
                   </li>
                   <li style={styles.listItem}>
                     <span style={styles.bullet}>•</span>
-                    <span><strong>Honour Insignia:</strong> A Citation issued by the Government of Kerala.</span>
+                    <span><strong>Honour Insignia:</strong> A Citation issued by the Government of Keralam.</span>
                   </li>
                 </ul>
               </div>
@@ -267,7 +267,7 @@ const Awards = () => {
               </div>
 
               <p style={{ ...styles.blockText, fontStyle: 'italic', marginTop: '1.5rem', color: 'var(--text-light)', marginBottom: 0 }}>
-                The Guru Gopinath Saparya Puraskaram stands as one of the highest recognitions dedicated to Keralanatanam, reaffirming the commitment of the Department of Cultural Affairs, Government of Kerala, and Guru Gopinath Natanagramam to safeguarding and advancing the invaluable artistic legacy of Dr. Guru Gopinath for future generations.
+                The Guru Gopinath Saparya Puraskaram stands as one of the highest recognitions dedicated to Keralanatanam, reaffirming the commitment of the Department of Cultural Affairs, Government of Keralam, and Guru Gopinath Natanagramam to safeguarding and advancing the invaluable artistic legacy of Dr. Guru Gopinath for future generations.
               </p>
             </div>
           </div>
@@ -336,7 +336,7 @@ const Awards = () => {
                 <div style={styles.aboutBlock}>
                   <h3 style={styles.blockTitle}>About The Fellowship</h3>
                   <p style={styles.blockText}>
-                    The <strong>Guru Gopinath State Fellowship</strong> is a prestigious fellowship instituted by Guru Gopinath Natanagramam, under the Department of Cultural Affairs, Government of Kerala, to encourage advanced study, research, documentation, creative practice, and innovation in the field of performing arts, with special emphasis on Keralanatanam and the artistic legacy of Natanakalanidhi Dr. Guru Gopinath. Guru Gopinath Natanagramam is a Government of Kerala cultural institution dedicated to the preservation, promotion, training, and research of Kerala’s performing arts.
+                    The <strong>Guru Gopinath State Fellowship</strong> is a prestigious fellowship instituted by Guru Gopinath Natanagramam, under the Department of Cultural Affairs, Government of Keralam, to encourage advanced study, research, documentation, creative practice, and innovation in the field of performing arts, with special emphasis on Keralanatanam and the artistic legacy of Natanakalanidhi Dr. Guru Gopinath. Guru Gopinath Natanagramam is a Government of Keralam cultural institution dedicated to the preservation, promotion, training, and research of Kerala’s performing arts.
                   </p>
                   <p style={styles.blockText}>
                     The fellowship aims to support outstanding artists, researchers, scholars, and practitioners who are committed to enriching the cultural heritage of Kerala through meaningful artistic and academic contributions. It seeks to promote original research, documentation, publications, choreography, archival work, and innovative projects that preserve and propagate the vision and values of Guru Gopinath for future generations.
@@ -352,7 +352,7 @@ const Awards = () => {
                     </li>
                     <li style={styles.listItem}>
                       <span style={styles.bullet}>•</span>
-                      <span><strong>Honour Insignia:</strong> An official Citation presented by the Government of Kerala in recognition of the fellow’s contribution to the field of arts and culture.</span>
+                      <span><strong>Honour Insignia:</strong> An official Citation presented by the Government of Keralam in recognition of the fellow’s contribution to the field of arts and culture.</span>
                     </li>
                   </ul>
                 </div>
@@ -384,7 +384,7 @@ const Awards = () => {
                 </div>
                 
                 <p style={{ ...styles.blockText, fontStyle: 'italic', marginTop: '1.5rem', color: 'var(--text-light)', marginBottom: 0 }}>
-                  The Guru Gopinath State Fellowship stands as a significant recognition of artistic merit and scholarly excellence, reaffirming the commitment of the Department of Cultural Affairs, Government of Kerala, and Guru Gopinath Natanagramam to preserving, promoting, and advancing the rich legacy of Kerala’s performing arts for generations to come.
+                  The Guru Gopinath State Fellowship stands as a significant recognition of artistic merit and scholarly excellence, reaffirming the commitment of the Department of Cultural Affairs, Government of Keralam, and Guru Gopinath Natanagramam to preserving, promoting, and advancing the rich legacy of Kerala’s performing arts for generations to come.
                 </p>
               </div>
 

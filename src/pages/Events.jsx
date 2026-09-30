@@ -32,7 +32,7 @@ const Events = () => {
       {/* Header Banner */}
       <section className="banner-section" style={styles.banner}>
         <div className="container" style={styles.bannerContainer}>
-          <span style={styles.govtLabel}>Department of Culture, Govt. of Kerala</span>
+          <span style={styles.govtLabel}>Department of Culture, Government of Keralam</span>
           <h1 className="banner-title" style={styles.bannerTitle}>Events & Cultural Calendar</h1>
           <p style={styles.bannerSubtitle}>
             Explore schedules of our annual dance festivals, stage performances, academic seminars, and recitals.
@@ -43,7 +43,7 @@ const Events = () => {
       {/* Main Listing */}
       <section className="section-padding" style={{ backgroundColor: 'var(--bg-main)' }}>
         <div className="container" style={{ maxWidth: '850px' }}>
-          
+
           {loading ? (
             <div style={styles.loaderContainer}>
               <div style={styles.spinner} />
@@ -66,7 +66,7 @@ const Events = () => {
                       {event.isFestival && <span style={styles.festBadge}>National Festival</span>}
                     </div>
                   )}
-                  
+
                   <div className="card-body" style={styles.cardBody}>
                     <div className="card-meta" style={styles.cardMeta}>
                       {event.date && (

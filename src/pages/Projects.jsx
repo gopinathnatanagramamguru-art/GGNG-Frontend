@@ -7,7 +7,7 @@ const Projects = () => {
       {/* Header Banner */}
       <section className="banner-section" style={styles.banner}>
         <div className="container" style={styles.bannerContainer}>
-          <span style={styles.govtLabel}>Department of Culture, Govt. of Kerala</span>
+          <span style={styles.govtLabel}>Department of Culture, Government of Keralam</span>
           <h1 className="banner-title" style={styles.bannerTitle}>Projects</h1>
         </div>
       </section>
@@ -15,7 +15,7 @@ const Projects = () => {
       {/* Main Video Section */}
       <section className="section-padding" style={{ backgroundColor: 'var(--bg-main)', paddingBottom: '7rem' }}>
         <div className="container" style={styles.videoContainer}>
-          
+
           <div style={styles.videoSectionHeader}>
             <span style={styles.sectionLabel}>Biographical Film</span>
             <h2 className="video-title" style={styles.videoTitle}>Mahapatham: The Dancing Legend</h2>

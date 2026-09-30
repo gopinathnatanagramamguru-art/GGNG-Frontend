@@ -4,7 +4,7 @@ import api from '../api';
 
 const getCourseBackgroundImage = (title) => {
   const normalizedTitle = title.toLowerCase().trim();
-  
+
   if (normalizedTitle.includes('kathakali')) {
     return '/kathakali_museum.png';
   }
@@ -41,7 +41,7 @@ const getCourseBackgroundImage = (title) => {
   if (normalizedTitle.includes('drawing') || normalizedTitle.includes('paint')) {
     return 'https://images.unsplash.com/photo-1513364776144-60967b0f800f?q=80&w=600&auto=format&fit=crop';
   }
-  
+
   return 'https://images.unsplash.com/photo-1524492412937-b28074a5d7da?q=80&w=600&auto=format&fit=crop';
 };
 
@@ -73,7 +73,7 @@ const Courses = () => {
           const titleB = b.title.toLowerCase();
           const isAFeatured = titleA.includes('kerala natanam certificate') || titleA.includes('integrated diploma');
           const isBFeatured = titleB.includes('kerala natanam certificate') || titleB.includes('integrated diploma');
-          
+
           if (isAFeatured && !isBFeatured) return -1;
           if (!isAFeatured && isBFeatured) return 1;
           return 0;
@@ -145,7 +145,7 @@ const Courses = () => {
     <div style={styles.page} className="animate-fade-up">
       <section className="banner-section" style={styles.banner}>
         <div className="container" style={styles.bannerContainer}>
-          <span style={styles.govtLabel}>Department of Culture, Govt. of Kerala</span>
+          <span style={styles.govtLabel}>Department of Culture, Government of Keralam</span>
           <h1 className="banner-title" style={styles.bannerTitle}>Courses & Training Programs</h1>
           <p style={styles.bannerSubtitle}>
             Enroll in structured certificate and diploma batches recognized by government authorities, coached by eminent artists.
@@ -172,7 +172,7 @@ const Courses = () => {
               </div>
             </div>
           </div>
-          
+
           <div style={styles.highlightCard}>
             <div style={styles.highlightHeader}>
               <Award size={22} color="var(--accent-color)" />
@@ -200,7 +200,7 @@ const Courses = () => {
 
       <section className="section-padding" style={{ backgroundColor: 'var(--bg-main)' }}>
         <div className="container main-grid" style={styles.mainGrid}>
-          
+
           {/* Left Column: Course Cards */}
           <div style={styles.coursesColumn}>
             {loading ? (
@@ -217,12 +217,12 @@ const Courses = () => {
                 {courses.map((course, index) => {
                   const isFeatured = course.title.toLowerCase().includes('kerala natanam certificate') || course.title.toLowerCase().includes('integrated diploma');
                   return (
-                    <div 
-                      key={course._id} 
+                    <div
+                      key={course._id}
                       style={{
                         ...styles.courseCard,
                         ...(isFeatured ? styles.featuredCourseCard : {})
-                      }} 
+                      }}
                       className={`card-hover animate-fade-up delay-${(index % 3) + 1}`}
                     >
                       <div style={{
@@ -250,28 +250,28 @@ const Courses = () => {
                           </div>
                           <h3 style={styles.courseTitle}>{course.title}</h3>
                         </div>
-                      <div className="course-meta" style={styles.courseMeta}>
-                        <div style={styles.metaItem}>
-                          <Award size={16} color="var(--primary-color)" />
-                          <span><strong>Fee:</strong> {course.fee}</span>
+                        <div className="course-meta" style={styles.courseMeta}>
+                          <div style={styles.metaItem}>
+                            <Award size={16} color="var(--primary-color)" />
+                            <span><strong>Fee:</strong> {course.fee}</span>
+                          </div>
+                          <div style={styles.metaItem}>
+                            <BadgeInfo size={16} color="var(--primary-color)" />
+                            <span><strong>Timings:</strong> {course.timing}</span>
+                          </div>
                         </div>
-                        <div style={styles.metaItem}>
-                          <BadgeInfo size={16} color="var(--primary-color)" />
-                          <span><strong>Timings:</strong> {course.timing}</span>
-                        </div>
+                        <p style={styles.courseDesc}>{course.description}</p>
+                        <button
+                          onClick={() => handleSelectCourse(course.title)}
+                          className="btn btn-outline"
+                          style={styles.applyBtn}
+                        >
+                          Inquire Admission
+                        </button>
                       </div>
-                      <p style={styles.courseDesc}>{course.description}</p>
-                      <button 
-                        onClick={() => handleSelectCourse(course.title)}
-                        className="btn btn-outline" 
-                        style={styles.applyBtn}
-                      >
-                        Inquire Admission
-                      </button>
                     </div>
-                  </div>
-                );
-              })}
+                  );
+                })}
               </div>
             )}
           </div>
@@ -281,7 +281,7 @@ const Courses = () => {
             <div style={styles.formCard}>
               <h3 style={styles.formTitle}>Admission Inquiry Form</h3>
               <p style={styles.formSubtitle}>Submit this form to express interest, and our registrar office will contact you with batch details.</p>
-              
+
               {submitSuccess && (
                 <div style={styles.successAlert}>
                   ✓ Inquiry submitted successfully! Our office will contact you shortly.
@@ -368,10 +368,10 @@ const Courses = () => {
                   />
                 </div>
 
-                <button 
-                  type="submit" 
-                  disabled={submitting} 
-                  className="btn btn-accent" 
+                <button
+                  type="submit"
+                  disabled={submitting}
+                  className="btn btn-accent"
                   style={{ width: '100%', marginTop: '0.5rem' }}
                 >
                   {submitting ? 'Submitting...' : 'Submit Inquiry'}
@@ -382,7 +382,7 @@ const Courses = () => {
             <div style={styles.alertCard}>
               <ShieldAlert size={20} color="var(--primary-color)" style={{ shrink: 0 }} />
               <div style={{ fontSize: '0.85rem', color: 'var(--text-light)' }}>
-                <strong>Govt. Recognition Notice:</strong> Certificates and diplomas are officially awarded by Guru Gopinath Natanagramam under the auspices of the Department of Culture, Govt. of Kerala.
+                <strong>Government Recognition Notice:</strong> Certificates and diplomas are officially awarded by Guru Gopinath Natanagramam under the auspices of the Department of Culture, Govt. of Kerala.
               </div>
             </div>
           </div>
@@ -582,123 +582,123 @@ const styles = {
     padding: '3rem 0',
     color: 'var(--text-light)',
   },
-    spinner: {
-      width: '40px',
-      height: '40px',
-      border: '4px solid rgba(122, 26, 37, 0.1)',
-      borderTop: '4px solid var(--primary-color)',
-      borderRadius: '50%',
-      margin: '0 auto 1rem auto',
-      animation: 'spin 1s linear infinite',
-    },
-    highlightsSection: {
-      backgroundColor: 'var(--primary-dark)',
-      color: 'var(--text-white)',
-      padding: '3rem 0',
-      borderBottom: '4px solid var(--accent-color)',
-      backgroundImage: 'linear-gradient(rgba(42, 6, 10, 0.95), rgba(42, 6, 10, 0.98)), url("https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=800&auto=format&fit=crop")',
-      backgroundSize: 'cover',
-      backgroundPosition: 'center',
-    },
-    highlightsContainer: {
-      display: 'grid',
-      gridTemplateColumns: '1fr 1fr',
-      gap: '2.5rem',
-    },
-    highlightCard: {
-      backgroundColor: 'rgba(255, 255, 255, 0.04)',
-      border: '1px solid rgba(212, 175, 55, 0.25)',
-      borderRadius: 'var(--radius-md)',
-      padding: '2rem',
-      display: 'flex',
-      flexDirection: 'column',
-      gap: '1.25rem',
-      boxShadow: '0 4px 20px rgba(0,0,0,0.2)',
-      backdropFilter: 'blur(10px)',
-    },
-    highlightHeader: {
-      display: 'flex',
-      alignItems: 'center',
-      gap: '0.75rem',
-      borderBottom: '1px solid rgba(255, 255, 255, 0.15)',
-      paddingBottom: '0.75rem',
-    },
-    highlightTitle: {
-      fontSize: '1.3rem',
-      color: 'var(--accent-light)',
-      margin: 0,
-      fontWeight: '600',
-    },
-    highlightBody: {
-      display: 'flex',
-      flexDirection: 'column',
-      gap: '1.25rem',
-    },
-    batchItem: {
-      display: 'flex',
-      alignItems: 'flex-start',
-      gap: '0.85rem',
-    },
-    batchBadge: {
-      backgroundColor: 'var(--accent-color)',
-      color: 'var(--primary-dark)',
-      padding: '0.25rem 0.6rem',
-      borderRadius: '4px',
-      fontSize: '0.75rem',
-      fontWeight: '700',
-      textTransform: 'uppercase',
-      letterSpacing: '0.5px',
-      flexShrink: 0,
-      boxShadow: '0 2px 4px rgba(0,0,0,0.15)',
-    },
-    batchText: {
-      fontSize: '0.95rem',
-      lineHeight: '1.6',
-      color: '#EADFD7',
-    },
-    feeGrid: {
-      display: 'grid',
-      gridTemplateColumns: '1fr 1fr',
-      gap: '2rem',
-    },
-    feeCol: {
-      display: 'flex',
-      flexDirection: 'column',
-      gap: '0.75rem',
-    },
-    feeColTitle: {
-      fontSize: '1.05rem',
-      color: 'var(--accent-color)',
-      borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
-      paddingBottom: '0.4rem',
-      marginBottom: '0.25rem',
-      fontWeight: '600',
-    },
-    feeList: {
-      listStyleType: 'none',
-      padding: 0,
-      margin: 0,
-      display: 'flex',
-      flexDirection: 'column',
-      gap: '0.75rem',
-      fontSize: '0.9rem',
-    },
-    feeBreakdown: {
-      display: 'block',
-      fontSize: '0.8rem',
-      color: '#C4B5B0',
-      marginTop: '0.15rem',
-    },
-  };
-  
-  // Injected dynamic media styles
-  const injectCoursesMediaStyles = () => {
-    if (typeof document !== 'undefined') {
-      const styleId = 'courses-media-queries';
-      if (!document.getElementById(styleId)) {
-        const styleSheet = document.createElement('style');
-        styleSheet.id = styleId;
-        styleSheet.innerText = `
+  spinner: {
+    width: '40px',
+    height: '40px',
+    border: '4px solid rgba(122, 26, 37, 0.1)',
+    borderTop: '4px solid var(--primary-color)',
+    borderRadius: '50%',
+    margin: '0 auto 1rem auto',
+    animation: 'spin 1s linear infinite',
+  },
+  highlightsSection: {
+    backgroundColor: 'var(--primary-dark)',
+    color: 'var(--text-white)',
+    padding: '3rem 0',
+    borderBottom: '4px solid var(--accent-color)',
+    backgroundImage: 'linear-gradient(rgba(42, 6, 10, 0.95), rgba(42, 6, 10, 0.98)), url("https://images.unsplash.com/photo-1514525253161-7a46d19cd819?q=80&w=800&auto=format&fit=crop")',
+    backgroundSize: 'cover',
+    backgroundPosition: 'center',
+  },
+  highlightsContainer: {
+    display: 'grid',
+    gridTemplateColumns: '1fr 1fr',
+    gap: '2.5rem',
+  },
+  highlightCard: {
+    backgroundColor: 'rgba(255, 255, 255, 0.04)',
+    border: '1px solid rgba(212, 175, 55, 0.25)',
+    borderRadius: 'var(--radius-md)',
+    padding: '2rem',
+    display: 'flex',
+    flexDirection: 'column',
+    gap: '1.25rem',
+    boxShadow: '0 4px 20px rgba(0,0,0,0.2)',
+    backdropFilter: 'blur(10px)',
+  },
+  highlightHeader: {
+    display: 'flex',
+    alignItems: 'center',
+    gap: '0.75rem',
+    borderBottom: '1px solid rgba(255, 255, 255, 0.15)',
+    paddingBottom: '0.75rem',
+  },
+  highlightTitle: {
+    fontSize: '1.3rem',
+    color: 'var(--accent-light)',
+    margin: 0,
+    fontWeight: '600',
+  },
+  highlightBody: {
+    display: 'flex',
+    flexDirection: 'column',
+    gap: '1.25rem',
+  },
+  batchItem: {
+    display: 'flex',
+    alignItems: 'flex-start',
+    gap: '0.85rem',
+  },
+  batchBadge: {
+    backgroundColor: 'var(--accent-color)',
+    color: 'var(--primary-dark)',
+    padding: '0.25rem 0.6rem',
+    borderRadius: '4px',
+    fontSize: '0.75rem',
+    fontWeight: '700',
+    textTransform: 'uppercase',
+    letterSpacing: '0.5px',
+    flexShrink: 0,
+    boxShadow: '0 2px 4px rgba(0,0,0,0.15)',
+  },
+  batchText: {
+    fontSize: '0.95rem',
+    lineHeight: '1.6',
+    color: '#EADFD7',
+  },
+  feeGrid: {
+    display: 'grid',
+    gridTemplateColumns: '1fr 1fr',
+    gap: '2rem',
+  },
+  feeCol: {
+    display: 'flex',
+    flexDirection: 'column',
+    gap: '0.75rem',
+  },
+  feeColTitle: {
+    fontSize: '1.05rem',
+    color: 'var(--accent-color)',
+    borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
+    paddingBottom: '0.4rem',
+    marginBottom: '0.25rem',
+    fontWeight: '600',
+  },
+  feeList: {
+    listStyleType: 'none',
+    padding: 0,
+    margin: 0,
+    display: 'flex',
+    flexDirection: 'column',
+    gap: '0.75rem',
+    fontSize: '0.9rem',
+  },
+  feeBreakdown: {
+    display: 'block',
+    fontSize: '0.8rem',
+    color: '#C4B5B0',
+    marginTop: '0.15rem',
+  },
+};
+
+// Injected dynamic media styles
+const injectCoursesMediaStyles = () => {
+  if (typeof document !== 'undefined') {
+    const styleId = 'courses-media-queries';
+    if (!document.getElementById(styleId)) {
+      const styleSheet = document.createElement('style');
+      styleSheet.id = styleId;
+      styleSheet.innerText = `
           @media (max-width: 900px) {
             .main-grid {
               grid-template-columns: 1fr !important;
@@ -729,10 +729,10 @@ const styles = {
             }
           }
         `;
-        document.head.appendChild(styleSheet);
-      }
+      document.head.appendChild(styleSheet);
     }
-  };
-  injectCoursesMediaStyles();
+  }
+};
+injectCoursesMediaStyles();
 
 export default Courses;

@@ -331,7 +331,7 @@ const Programs = () => {
       {/* Header Banner */}
       <section className="banner-section" style={styles.banner}>
         <div className="container" style={styles.bannerContainer}>
-          <span style={styles.govtLabel}>Department of Culture, Govt. of Kerala</span>
+          <span style={styles.govtLabel}>Department of Culture, Government of Keralam</span>
           <h1 className="banner-title" style={styles.bannerTitle}>Our Programs</h1>
           <p style={styles.bannerSubtitle}>
             Witness the historical preservation of art, cultural festivals, and community outreach initiatives by Guru Gopinath Natanagramam.

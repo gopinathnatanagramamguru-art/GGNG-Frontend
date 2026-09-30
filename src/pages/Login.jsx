@@ -8,7 +8,7 @@ const Login = () => {
   const [password, setPassword] = useState('');
   const [error, setError] = useState(null);
   const [loading, setLoading] = useState(false);
-  
+
   const navigate = useNavigate();
 
   // If already logged in, redirect to admin page
@@ -50,7 +50,7 @@ const Login = () => {
           <div style={styles.iconContainer}>
             <ShieldCheck size={32} color="var(--primary-color)" />
           </div>
-          <span style={styles.govTag}>Govt. of Kerala Undertaking</span>
+          <span style={styles.govTag}>Government of Keralam Undertaking</span>
           <h2 style={styles.title}>Admin Portal Login</h2>
           <p style={styles.subtitle}>Sign in to manage museum exhibits, course details, events, and student inquiries.</p>
         </div>
@@ -96,10 +96,10 @@ const Login = () => {
             </div>
           </div>
 
-          <button 
-            type="submit" 
-            disabled={loading} 
-            className="btn btn-primary" 
+          <button
+            type="submit"
+            disabled={loading}
+            className="btn btn-primary"
             style={{ width: '100%', marginTop: '1rem', padding: '0.85rem' }}
           >
             {loading ? 'Authenticating...' : 'Secure Sign In'}

@@ -38,7 +38,7 @@ const Navbar = () => {
             <img src="/logo.png" alt="Guru Gopinath Natanagramam Logo" style={{ width: '100%', height: '100%', objectFit: 'cover' }} />
           </div>
           <div className="navbar-title-container">
-            <span className="govt-tag">Govt. of Kerala Authority</span>
+            <span className="govt-tag">Government of Keralam</span>
             <span className="navbar-title">Guru Gopinath Natanagramam</span>
           </div>
         </Link>
