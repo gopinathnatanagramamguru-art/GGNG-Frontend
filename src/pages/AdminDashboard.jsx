@@ -198,8 +198,15 @@ const AdminDashboard = () => {
     setIsEditing(true);
     setEditId(item._id);
     // Format date string to match input field format: YYYY-MM-DDThh:mm
-    const dateObj = new Date(item.date);
-    const dateString = dateObj.toISOString().slice(0, 16);
+    let dateString = '';
+    if (item.date) {
+      try {
+        const dateObj = new Date(item.date);
+        if (!isNaN(dateObj.getTime())) {
+          dateString = dateObj.toISOString().slice(0, 16);
+        }
+      } catch (e) {}
+    }
     
     setEventForm({
       title: item.title,
@@ -672,7 +679,7 @@ const AdminDashboard = () => {
                       <tbody>
                         {events.map((item) => (
                           <tr key={item._id}>
-                            <td>{new Date(item.date).toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' })}</td>
+                            <td>{item.date && !isNaN(new Date(item.date).getTime()) ? new Date(item.date).toLocaleString('en-US', { month: 'short', day: 'numeric', year: 'numeric', hour: '2-digit', minute: '2-digit' }) : 'N/A'}</td>
                             <td>{item.location}</td>
                             <td>{item.isFestival ? <span style={{ ...styles.categoryLabel, backgroundColor: '#fdf2e9', color: '#d9480f' }}>Festival</span> : <span style={styles.categoryLabel}>Event</span>}</td>
                             <td><strong>{item.title}</strong></td>

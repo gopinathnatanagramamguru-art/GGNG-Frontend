@@ -39,7 +39,7 @@ const Footer = () => {
           <ul style={styles.list}>
             <li style={styles.contactItem}>
               <MapPin size={18} color="var(--accent-color)" style={{ shrink: 0 }} />
-              <span style={styles.text}>Guruji Road, Vattiyoorkavu, Thiruvananthapuram, Kerala 695013</span>
+              <span style={styles.text}>Guruji Road, Vattiyoorkavu, Thiruvananthapuram, Keralam 695013</span>
             </li>
             <li style={styles.contactItem}>
               <Phone size={18} color="var(--accent-color)" />

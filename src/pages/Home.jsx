@@ -23,7 +23,7 @@ const LEADERS = [
     image: "/anjana_m.png"
   },
   {
-    name: "K Inbasekar IAS",
+    name: "Shri K Inbasekar IAS",
     role: "Director",
     department: "Directorate of Culture, Government of Keralam",
     image: "/k_inbasekar.png",
