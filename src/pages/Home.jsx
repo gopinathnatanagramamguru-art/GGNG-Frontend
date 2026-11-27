@@ -17,10 +17,11 @@ const LEADERS = [
     image: "/pc_vishnunadh.png"
   },
   {
-    name: "Smt Anjana M IAS",
+    name: "Shri Gopalakrishnan K IAS",
     role: "Special Secretary",
     department: "Cultural Affairs, Government of Keralam",
-    image: "/anjana_m.png"
+    image: "/gopalakrishnan_k.jpg",
+    objectPosition: "center 15%"
   },
   {
     name: "Shri K Inbasekar IAS",
