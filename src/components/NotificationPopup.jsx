@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
-import { Bell, ExternalLink, Sparkles, X } from 'lucide-react';
-import { CAMP_NOTIFICATION } from '../config/campNotification';
+import { Bell, Download, ExternalLink, Sparkles, X } from 'lucide-react';
+import { CAMP_NOTIFICATION, CAMP_PDF_NOTIFICATION } from '../config/campNotification';
 
 const NotificationPopup = () => {
   const [isOpen, setIsOpen] = useState(true);
@@ -109,6 +109,16 @@ const NotificationPopup = () => {
             </button>
           )}
 
+          <a
+            href={CAMP_PDF_NOTIFICATION.fileUrl}
+            download={CAMP_PDF_NOTIFICATION.downloadName}
+            className="btn btn-accent notification-popup-btn"
+            style={styles.registerBtn}
+          >
+            <span>Download Notification</span>
+            <Download size={16} />
+          </a>
+
           <button
             type="button"
             onClick={() => setIsOpen(false)}
@@ -139,7 +149,7 @@ const styles = {
   modal: {
     position: 'relative',
     width: '100%',
-    maxWidth: '500px',
+    maxWidth: '540px',
     maxHeight: 'calc(100dvh - 2rem)',
     overflowX: 'hidden',
     overflowY: 'auto',
