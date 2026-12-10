@@ -1,64 +1,105 @@
 import React, { useState } from 'react';
-import { Bell, ExternalLink } from 'lucide-react';
-import { CAMP_NOTIFICATION } from '../config/campNotification';
+import { Bell, Download, ExternalLink, FileText } from 'lucide-react';
+import { CAMP_NOTIFICATION, CAMP_PDF_NOTIFICATION } from '../config/campNotification';
 
 const CampNotificationCard = () => {
   const [linkPending, setLinkPending] = useState(false);
   const hasFormLink = Boolean(CAMP_NOTIFICATION.googleFormUrl);
 
-  return (
-    <div style={styles.card} className="card-hover home-notification-card">
-      <div style={styles.left} className="home-notification-left">
-        <div style={styles.iconBox}>
-          <Bell size={28} color="var(--primary-color)" />
-        </div>
-        <div style={styles.body} className="home-notification-body">
-          <span style={styles.badge}>{CAMP_NOTIFICATION.badge}</span>
-          <h3 style={styles.title} className="home-notification-title">
-            {CAMP_NOTIFICATION.title}
-          </h3>
-          <p style={styles.highlight}>{CAMP_NOTIFICATION.popupMessage}</p>
-          <p style={styles.text}>{CAMP_NOTIFICATION.subtitle}</p>
-          {linkPending && !hasFormLink && (
-            <p style={styles.pending}>
-              Google Form registration link will be updated shortly.
-            </p>
-          )}
-        </div>
-      </div>
+  const notifications = [
+    {
+      id: CAMP_PDF_NOTIFICATION.id,
+      badge: CAMP_PDF_NOTIFICATION.badge,
+      title: CAMP_PDF_NOTIFICATION.title,
+      highlight: CAMP_PDF_NOTIFICATION.highlight,
+      subtitle: CAMP_PDF_NOTIFICATION.subtitle,
+      ctaLabel: CAMP_PDF_NOTIFICATION.ctaLabel,
+      href: CAMP_PDF_NOTIFICATION.fileUrl,
+      downloadName: CAMP_PDF_NOTIFICATION.downloadName,
+      icon: 'pdf',
+    },
+    {
+      id: 'katharsis-camp',
+      badge: CAMP_NOTIFICATION.badge,
+      title: CAMP_NOTIFICATION.title,
+      highlight: CAMP_NOTIFICATION.popupMessage,
+      subtitle: CAMP_NOTIFICATION.subtitle,
+      ctaLabel: CAMP_NOTIFICATION.ctaLabel,
+      href: hasFormLink ? CAMP_NOTIFICATION.googleFormUrl : '',
+      external: true,
+      icon: 'bell',
+    },
+  ];
 
-      <div style={styles.action} className="home-notification-action">
-        {hasFormLink ? (
-          <a
-            href={CAMP_NOTIFICATION.googleFormUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn btn-primary home-notification-btn"
-            style={styles.btn}
-          >
-            <span>{CAMP_NOTIFICATION.ctaLabel}</span>
-            <ExternalLink size={16} />
-          </a>
-        ) : (
-          <button
-            type="button"
-            onClick={() => setLinkPending(true)}
-            className="btn btn-primary home-notification-btn"
-            style={styles.btn}
-          >
-            <span>{CAMP_NOTIFICATION.ctaLabel}</span>
-            <ExternalLink size={16} />
-          </button>
-        )}
-      </div>
+  return (
+    <div style={styles.list}>
+      {notifications.map((item) => {
+        const IconComponent = item.icon === 'pdf' ? FileText : Bell;
+        const ActionIcon = item.icon === 'pdf' ? Download : ExternalLink;
+
+        return (
+          <div key={item.id} style={styles.card} className="card-hover home-notification-card">
+            <div style={styles.left} className="home-notification-left">
+              <div style={styles.iconBox}>
+                <IconComponent size={28} color="var(--primary-color)" />
+              </div>
+              <div style={styles.body} className="home-notification-body">
+                <span style={styles.badge}>{item.badge}</span>
+                <h3 style={styles.title} className="home-notification-title">
+                  {item.title}
+                </h3>
+                <p style={styles.highlight}>{item.highlight}</p>
+                <p style={styles.text}>{item.subtitle}</p>
+                {item.id === 'katharsis-camp' && linkPending && !hasFormLink && (
+                  <p style={styles.pending}>
+                    Google Form registration link will be updated shortly.
+                  </p>
+                )}
+              </div>
+            </div>
+
+            <div style={styles.action} className="home-notification-action">
+              {item.href ? (
+                <a
+                  href={item.href}
+                  download={item.downloadName || undefined}
+                  target={item.external ? '_blank' : undefined}
+                  rel={item.external ? 'noopener noreferrer' : undefined}
+                  className="btn btn-primary home-notification-btn"
+                  style={styles.btn}
+                >
+                  <span>{item.ctaLabel}</span>
+                  <ActionIcon size={16} />
+                </a>
+              ) : (
+                <button
+                  type="button"
+                  onClick={() => setLinkPending(true)}
+                  className="btn btn-primary home-notification-btn"
+                  style={styles.btn}
+                >
+                  <span>{item.ctaLabel}</span>
+                  <ActionIcon size={16} />
+                </button>
+              )}
+            </div>
+          </div>
+        );
+      })}
     </div>
   );
 };
 
 const styles = {
-  card: {
+  list: {
     maxWidth: '900px',
     margin: '0 auto',
+    display: 'flex',
+    flexDirection: 'column',
+    gap: '1.5rem',
+  },
+  card: {
+    width: '100%',
     backgroundColor: 'var(--bg-card)',
     borderRadius: 'var(--radius-md)',
     border: '2px solid var(--accent-color)',

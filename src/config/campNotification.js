@@ -8,3 +8,14 @@ export const CAMP_NOTIFICATION = {
   googleFormUrl:
     "https://docs.google.com/forms/d/e/1FAIpQLScVT7C-cpJRuf-GqL7UIRWGaGLyzLbSEF6K_wXH9BXTg6BuoA/viewform?usp=publish-editor",
 };
+
+export const CAMP_PDF_NOTIFICATION = {
+  id: "childrens-camp-26-pdf",
+  badge: "Download Notification",
+  title: "കഥാർസിസ്",
+  highlight: "Children's Camp 2026 PDF Notice",
+  subtitle: "Download the attached Children's Camp 2026 PDF document.",
+  ctaLabel: "Download PDF",
+  fileUrl: "/Children's%20Camp%2026.pdf",
+  downloadName: "Children's Camp 26.pdf",
+};

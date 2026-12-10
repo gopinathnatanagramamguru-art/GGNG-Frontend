@@ -434,9 +434,25 @@ textarea.form-control {
   padding-left: 100%;
 }
 
+.ticker-wrap:hover .ticker-content {
+  animation-play-state: paused;
+}
+
 .ticker-item {
   display: inline-block;
   padding: 0 2rem;
+}
+
+.ticker-link {
+  color: var(--accent-color);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+
+.ticker-link:hover {
+  color: var(--text-white);
 }
 
 @keyframes ticker {

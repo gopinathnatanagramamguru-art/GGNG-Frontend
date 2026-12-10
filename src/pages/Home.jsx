@@ -87,7 +87,9 @@ const Home = () => {
       {/* Government Banner Ticker */}
       <div className="ticker-wrap">
         <div className="ticker-content">
-          <span className="ticker-item">🔔 {CAMP_NOTIFICATION.popupMessage} — Register via Google Form!</span>
+          <Link to="/notification" className="ticker-item ticker-link">
+            🔔 {CAMP_NOTIFICATION.popupMessage} — Register via Google Form!
+          </Link>
           <span className="ticker-item">🏛️ Welcome to Guru Gopinath Natanagramam - India's premier dance learning and research center.</span>
           <span className="ticker-item">📣 Admissions are now open for Kerala Natanam and Classical Music courses (2026 batches).</span>
           <span className="ticker-item">🌟 Special Lecture Demonstration & Seminars on Kerala Natanam scheduled every month.</span>
