@@ -18,11 +18,15 @@ import Login from './pages/Login';
 import AdminDashboard from './pages/AdminDashboard';
 import AdminRoute from './components/AdminRoute';
 import Projects from './pages/Projects';
+import NotificationPopup from './components/NotificationPopup';
 
 function App() {
   return (
     <Router>
       <div style={styles.appContainer}>
+        {/* Centered Welcome Notification Popup */}
+        <NotificationPopup />
+
         {/* Responsive Header Navigation */}
         <Navbar />
 

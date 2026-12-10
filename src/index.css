@@ -659,4 +659,70 @@ textarea.form-control {
     overflow-x: auto;
     -webkit-overflow-scrolling: touch;
   }
+
+  /* Notification Popup & Home Section Mobile Responsiveness */
+  .notification-popup-overlay {
+    padding: 0.75rem !important;
+  }
+
+  .notification-popup-modal {
+    padding: 2rem 1.25rem 1.5rem !important;
+  }
+
+  .notification-popup-icon {
+    width: 52px !important;
+    height: 52px !important;
+    margin-bottom: 0.75rem !important;
+  }
+
+  .notification-popup-subtitle {
+    font-size: 0.9rem !important;
+    margin-bottom: 1rem !important;
+  }
+
+  .notification-popup-actions {
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 0.65rem !important;
+  }
+
+  .notification-popup-btn {
+    width: 100% !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
+
+  .home-notification-card {
+    padding: 1.25rem !important;
+    gap: 1.25rem !important;
+    flex-direction: column !important;
+    align-items: stretch !important;
+  }
+
+  .home-notification-left {
+    flex-direction: column !important;
+    align-items: center !important;
+    text-align: center !important;
+    gap: 0.9rem !important;
+    flex: 1 1 auto !important;
+  }
+
+  .home-notification-body {
+    align-items: center !important;
+  }
+
+  .home-notification-title {
+    font-size: 1.25rem !important;
+  }
+
+  .home-notification-action {
+    width: 100% !important;
+    justify-content: center !important;
+  }
+
+  .home-notification-btn {
+    width: 100% !important;
+    white-space: normal !important;
+    text-align: center !important;
+  }
 }
