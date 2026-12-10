@@ -18,6 +18,7 @@ import Login from './pages/Login';
 import AdminDashboard from './pages/AdminDashboard';
 import AdminRoute from './components/AdminRoute';
 import Projects from './pages/Projects';
+import Notification from './pages/Notification';
 import NotificationPopup from './components/NotificationPopup';
 
 function App() {
@@ -41,6 +42,7 @@ function App() {
             <Route path="/courses" element={<Courses />} />
             <Route path="/awards" element={<Awards />} />
             <Route path="/events" element={<Events />} />
+            <Route path="/notification" element={<Notification />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/rti" element={<RTI />} />
             <Route path="/login" element={<Login />} />

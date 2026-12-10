@@ -1,8 +1,8 @@
 export const CAMP_NOTIFICATION = {
   title: "കഥാർസിസ്  Children's Camp",
-  popupMessage: "കഥാർസിസ്  Children's Camp Registration is out",
+  popupMessage: "കഥാർസിസ്  Registration is out",
   subtitle:
-    "Guru Gopinath Natanagramam invites young talents to join the കഥാർസിസ് Children's Camp. Complete your registration using the Google Form link.",
+    "Guru Gopinath Natanagramam invites young talents to join the കഥാർസിസ്. Complete your registration using the Google Form link.",
   badge: "Notification",
   ctaLabel: "Register via Google Form",
   googleFormUrl:

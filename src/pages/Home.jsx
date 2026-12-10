@@ -1,8 +1,9 @@
 import React, { useEffect, useState, useRef } from 'react';
 import { Link } from 'react-router-dom';
-import { Landmark, GraduationCap, Calendar, Compass, ArrowRight, User, Bell, ExternalLink } from 'lucide-react';
+import { Landmark, GraduationCap, Calendar, Compass, ArrowRight, User } from 'lucide-react';
 import api from '../api';
 import { CAMP_NOTIFICATION } from '../config/campNotification';
+import CampNotificationCard from '../components/CampNotificationCard';
 
 const LEADERS = [
   {
@@ -43,7 +44,6 @@ const Home = () => {
   const [exhibits, setExhibits] = useState([]);
   const [events, setEvents] = useState([]);
   const [leadershipVisible, setLeadershipVisible] = useState(false);
-  const [campLinkPending, setCampLinkPending] = useState(false);
   const leadershipRef = useRef(null);
 
   useEffect(() => {
@@ -134,51 +134,7 @@ const Home = () => {
             </p>
           </div>
 
-          <div style={styles.notificationCard} className="card-hover home-notification-card">
-            <div style={styles.notificationLeft} className="home-notification-left">
-              <div style={styles.notificationIconBox}>
-                <Bell size={28} color="var(--primary-color)" />
-              </div>
-              <div style={styles.notificationBody} className="home-notification-body">
-                <span style={styles.notificationBadge}>{CAMP_NOTIFICATION.badge}</span>
-                <h3 style={styles.notificationTitle} className="home-notification-title">
-                  {CAMP_NOTIFICATION.title}
-                </h3>
-                <p style={styles.notificationHighlight}>{CAMP_NOTIFICATION.popupMessage}</p>
-                <p style={styles.notificationText}>{CAMP_NOTIFICATION.subtitle}</p>
-                {campLinkPending && !CAMP_NOTIFICATION.googleFormUrl && (
-                  <p style={styles.notificationPending}>
-                    Google Form registration link will be updated shortly.
-                  </p>
-                )}
-              </div>
-            </div>
-
-            <div style={styles.notificationAction} className="home-notification-action">
-              {CAMP_NOTIFICATION.googleFormUrl ? (
-                <a
-                  href={CAMP_NOTIFICATION.googleFormUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn btn-primary home-notification-btn"
-                  style={styles.notificationBtn}
-                >
-                  <span>{CAMP_NOTIFICATION.ctaLabel}</span>
-                  <ExternalLink size={16} />
-                </a>
-              ) : (
-                <button
-                  type="button"
-                  onClick={() => setCampLinkPending(true)}
-                  className="btn btn-primary home-notification-btn"
-                  style={styles.notificationBtn}
-                >
-                  <span>{CAMP_NOTIFICATION.ctaLabel}</span>
-                  <ExternalLink size={16} />
-                </button>
-              )}
-            </div>
-          </div>
+          <CampNotificationCard />
         </div>
       </section>
 
@@ -786,88 +742,6 @@ const styles = {
   notificationSection: {
     backgroundColor: 'var(--bg-main)',
     borderBottom: '1px solid var(--border-color)',
-  },
-  notificationCard: {
-    maxWidth: '900px',
-    margin: '0 auto',
-    backgroundColor: 'var(--bg-card)',
-    borderRadius: 'var(--radius-md)',
-    border: '2px solid var(--accent-color)',
-    boxShadow: 'var(--shadow-md)',
-    padding: '2rem',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'space-between',
-    gap: '1.5rem',
-    flexWrap: 'wrap',
-  },
-  notificationLeft: {
-    display: 'flex',
-    alignItems: 'flex-start',
-    gap: '1.25rem',
-    flex: '1 1 260px',
-    minWidth: 0,
-  },
-  notificationIconBox: {
-    width: '56px',
-    height: '56px',
-    borderRadius: '50%',
-    backgroundColor: 'var(--bg-alt)',
-    border: '2px dashed var(--accent-color)',
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'center',
-    flexShrink: 0,
-  },
-  notificationBody: {
-    display: 'flex',
-    flexDirection: 'column',
-    gap: '0.45rem',
-    minWidth: 0,
-  },
-  notificationBadge: {
-    display: 'inline-block',
-    width: 'fit-content',
-    backgroundColor: 'rgba(212, 175, 55, 0.18)',
-    color: 'var(--primary-dark)',
-    border: '1px solid var(--accent-color)',
-    borderRadius: '999px',
-    padding: '0.2rem 0.75rem',
-    fontSize: '0.72rem',
-    fontWeight: '700',
-    textTransform: 'uppercase',
-    letterSpacing: '0.8px',
-  },
-  notificationTitle: {
-    fontSize: '1.5rem',
-    color: 'var(--primary-dark)',
-  },
-  notificationHighlight: {
-    fontSize: '1rem',
-    fontWeight: '600',
-    color: 'var(--primary-color)',
-  },
-  notificationText: {
-    fontSize: '0.95rem',
-    color: 'var(--text-light)',
-    lineHeight: '1.6',
-  },
-  notificationPending: {
-    fontSize: '0.88rem',
-    fontWeight: '600',
-    color: 'var(--primary-color)',
-    marginTop: '0.25rem',
-  },
-  notificationAction: {
-    display: 'flex',
-    alignItems: 'center',
-    justifyContent: 'flex-end',
-  },
-  notificationBtn: {
-    display: 'inline-flex',
-    alignItems: 'center',
-    gap: '0.5rem',
-    whiteSpace: 'nowrap',
   },
 };
 

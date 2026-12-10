@@ -23,6 +23,7 @@ const Navbar = () => {
     { name: 'Courses', path: '/courses' },
     { name: 'Awards & Recognition', path: '/awards' },
     { name: 'Events & News', path: '/events' },
+    { name: 'Notification', path: '/notification' },
     { name: 'RTI', path: '/rti' },
     { name: 'Contact', path: '/contact' },
   ];
@@ -115,12 +116,13 @@ const styles = {
   desktopMenu: {
     display: 'flex',
     alignItems: 'center',
-    gap: '1.5rem',
+    gap: '1.15rem',
   },
   link: {
     padding: '0.5rem 0',
-    fontSize: '0.95rem',
+    fontSize: '0.92rem',
     fontWeight: '500',
+    whiteSpace: 'nowrap',
     transition: 'var(--transition-fast)',
   },
   adminLoginLink: {
@@ -188,7 +190,7 @@ const injectMediaStyles = () => {
       const styleSheet = document.createElement('style');
       styleSheet.id = styleId;
       styleSheet.innerText = `
-        @media (max-width: 900px) {
+        @media (max-width: 1120px) {
           .desktop-menu {
             display: none !important;
           }
